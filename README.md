@@ -1,6 +1,6 @@
 ### Hi there 👋  
 
-I am a full-stack developer with over 5 years of experience.  
+I am a full-stack developer with over 6 years of experience.  
 
 I have worked with and on a microservices-based **e-commerce** platform developed and maintained by [Juice](https://www.juice.com.hr/),  
 integrating various **payment** services, implementing **SEO** requirements for **multi-market webshops**, ERP integration, **CRM** and **CMS**.  
@@ -9,13 +9,13 @@ My technical skills include working with **Angular** framework, **Node.js**, Boo
 
 My programming languages are **TypeScript** and **Golang**, plus rusty Java and R.     
 
-I have experience in DevOps processes (Jenkins, AWS, GitHub actions) and Agile development (Jira).
+I have experience in DevOps processes (Jenkins, AWS, GitHub Actions) and Agile development (Jira).
 
 I have average communication and presentation skills, a good attitude toward **teamwork**, and experience **onboarding** Junior developers. 
 
 I am also interested in **UX** design, **DX** and femtech.
 
-- 🔭 I’m currently working on a Web 3.0 decentralised network system for the Travel Industry for [Camino](https://camino.network/)  
+- 🔭 I’m currently working on a MongoDB-to-PostgreSQL migration, containerisation, and CI/CD implementation 
 - 🌱 I’m currently learning React
 <!--  👯 I’m looking to collaborate on 
 - 🤔 I’m looking for help with SEO -->
