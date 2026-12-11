@@ -9,7 +9,7 @@ My technical skills include working with **Angular** framework, **Node.js**, Boo
 
 My programming languages are **TypeScript** and **Golang**, plus rusty Java and R.     
 
-I have experience in DevOps processes (Jenkins, AWS, GitHub Actions) and Agile development (Jira).
+I have experience in DevOps processes (Jenkins, AWS, GitHub Actions, GCP) and Agile development (Jira).
 
 I have average communication and presentation skills, a good attitude toward **teamwork**, and experience **onboarding** Junior developers. 
 
